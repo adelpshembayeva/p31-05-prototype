@@ -22,7 +22,7 @@
 
 
 ```
-https://www.figma.com/design/z4mawH6DPy9Ufw7SOTpZaX/p31-%C2%B7-Adel-Pshembayeva?node-id=31-2&t=BbdwO4046ZevJzKK-1
+[https://www.figma.com/design/z4mawH6DPy9Ufw7SOTpZaX/p31-%C2%B7-Adel-Pshembayeva?node-id=31-2&t=BbdwO4046ZevJzKK-1](https://www.figma.com/proto/z4mawH6DPy9Ufw7SOTpZaX/p31-%C2%B7-Adel-Pshembayeva?node-id=92-3485&t=9TiaUG1mPrGeY7GI-1&scaling=min-zoom&content-scaling=fixed&page-id=31%3A2&starting-point-node-id=92%3A3485)
 ```
 
 ## Где работаем
